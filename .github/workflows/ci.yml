@@ -27,6 +27,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
         # The minimum declared in the gemspec and the latest release. 5.4 is the oldest
         # version whose options DSL resolves against our own config builder.
         doorkeeper:
